@@ -1,7 +1,7 @@
 {
   "dealership": "Harris Kia",
-  "generated_at": "2026-11-18T13:26:44",
-  "vehicle_count": 249,
+  "generated_at": "2026-12-09T22:37:48",
+  "vehicle_count": 229,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1248,17 +1248,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Carnival LX+ | 8-Passenger | Navigation",
-      "vin": "KNDNB5K3XT6633269",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/35a177fa3dca.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Carnival",
-      "condition": "new",
-      "price": 47445.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia EV9 Light | Leatherette Seats | 7-Passenger",
       "vin": "KNDAA5S27T6068634",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/d6842914a546.html",
@@ -1267,28 +1256,6 @@
       "model": "EV9",
       "condition": "new",
       "price": 59995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia EV9 GT AWD | Navigation | Premium Audio",
-      "vin": "KNDAAFS74T6080001",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/6152a0c2c08d.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "EV9",
-      "condition": "new",
-      "price": 85045.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia EV9 Land w/Premium Package",
-      "vin": "KNDADFS53T6087902",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/da41bb324186.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "EV9 Land w/Premium Package",
-      "condition": "new",
-      "price": 78030.0,
       "price_currency": "CAD"
     },
     {
@@ -1358,7 +1325,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia K4 GT-Line Turbo | Sunroof | Navigation",
+      "name": "2026 Kia K4 GT-Line Turbo Limited | Sunroof | Navigation",
       "vin": "3KPFW4DC8TE384819",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/72d295976db8.html",
       "year": 2026,
@@ -1409,7 +1376,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41945.0,
+      "price": 40945.0,
       "price_currency": "CAD"
     },
     {
@@ -1420,7 +1387,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41945.0,
+      "price": 40945.0,
       "price_currency": "CAD"
     },
     {
@@ -1431,7 +1398,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41945.0,
+      "price": 40945.0,
       "price_currency": "CAD"
     },
     {
@@ -1442,18 +1409,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 48445.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wave | Sunroof | Navigation",
-      "vin": "KNDCT3L16T5158571",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/548821baa6a8.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 44695.0,
+      "price": 40945.0,
       "price_currency": "CAD"
     },
     {
@@ -1464,7 +1420,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41945.0,
+      "price": 40945.0,
       "price_currency": "CAD"
     },
     {
@@ -1475,18 +1431,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41945.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+ | Parking Sensors | Navigation",
-      "vin": "KNDCR3L15T5161119",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/8ca42938b267.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 41695.0,
+      "price": 40945.0,
       "price_currency": "CAD"
     },
     {
@@ -1497,7 +1442,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41730.0,
+      "price": 40730.0,
       "price_currency": "CAD"
     },
     {
@@ -1508,29 +1453,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41945.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wave | Sunroof | Navigation",
-      "vin": "KNDCT3L19T5160721",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/b9d0e23f6bf3.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 44945.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wave | Sunroof | Navigation",
-      "vin": "KNDCT3L11T5160745",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/3c4a8aa22f15.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 44695.0,
+      "price": 40945.0,
       "price_currency": "CAD"
     },
     {
@@ -1575,17 +1498,6 @@
       "model": "Niro EV",
       "condition": "new",
       "price": 41945.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind | Navigation | Remote Start",
-      "vin": "KNDCP3L18T5162027",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/94c2d097186b.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 38730.0,
       "price_currency": "CAD"
     },
     {
@@ -1655,17 +1567,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sorento Hybrid SX AWD | Panoramic Sunroof | Bose Sound",
-      "vin": "KNDRHDJG8T5552369",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/4f965e0cfbc4.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sorento Hybrid",
-      "condition": "new",
-      "price": 57230.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Sorento Hybrid EX AWD | Collision Avoidance | 6-Passenger",
       "vin": "KNDRGDJG6T5567648",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/69d330f83c16.html",
@@ -1707,50 +1608,6 @@
       "model": "Sportage Hybrid",
       "condition": "new",
       "price": 50495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage Hybrid EX AWD | Navigation | Leatherette Seats",
-      "vin": "KNDPVDDG5T7327231",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/86475ae23d98.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 43345.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage EX AWD | Parking Sensors | Navigation",
-      "vin": "KNDPVCDF2T7452740",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/ef647257f4eb.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 39795.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage LX AWD | Push Button Start | Parking Sensors",
-      "vin": "KNDPUCDF6T7493794",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/68fa5bdda2a0.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 38195.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage LX AWD | Push Button Start | Pink Wrap!",
-      "vin": "KNDPUCDF4T7493194",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/02a0630b549d.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 41895.0,
       "price_currency": "CAD"
     },
     {
@@ -1831,17 +1688,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage X-Line Limited AWD | Panoramic Sunroof | Parking Sensors",
-      "vin": "KNDPXCDF8T7526799",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/69af667a84dc.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 46945.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Sportage X-Line AWD | Leatherette Seats | Back-Up Camera",
       "vin": "KNDPUCDF2T7527536",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/e3fcb772b8fe.html",
@@ -1856,17 +1702,6 @@
       "name": "2026 Kia Sportage EX Premium AWD | Heated Seats | Navigation",
       "vin": "KNDPVCDF3T7530538",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/385a24a37665.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 43730.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage EX Premium AWD | Heated Seats | Panoramic Sunroof",
-      "vin": "KNDPVCDF0T7530044",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/cb17b7565a17.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sportage",
@@ -1919,50 +1754,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Carnival Hybrid SX | Leather Seats | Parking Sensors",
-      "vin": "KNDNE5KA2V6243906",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/336cee4f9400.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Carnival Hybrid",
-      "condition": "new",
-      "price": 58980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Carnival Hybrid LX+ | 8-Passenger | Power Liftgate",
-      "vin": "KNDNB5KA0V6243704",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/eaecea43e72b.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Carnival Hybrid",
-      "condition": "new",
-      "price": 51230.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Carnival SX+ 7-Passenger | Sunroof | Leather Seats",
-      "vin": "KNDNE5K31V6658569",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/cbea3327adb9.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Carnival",
-      "condition": "new",
-      "price": 58730.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Carnival LX | Parking Assist | Navigation",
-      "vin": "KNDNB5K30V6659074",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/08e264ab0772.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Carnival",
-      "condition": "new",
-      "price": 45330.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Carnival EX+ | Navigation | Parking Sensors",
       "vin": "KNDNC5K3XV6672346",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/5142e70c1a05.html",
@@ -1974,28 +1765,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Carnival LX+ | 8-Passenger | Power Liftgate",
-      "vin": "KNDNB5K35V6672161",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/eacf0a1750d7.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Carnival",
-      "condition": "new",
-      "price": 48830.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Carnival EX | Parking Sensors | Leatherette Seats",
-      "vin": "KNDNC5K34V6679244",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/cff764024dd6.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Carnival",
-      "condition": "new",
-      "price": 51730.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Carnival LX",
       "vin": "KNDNB5K3XV6680773",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/348cc3733a06.html",
@@ -2004,6 +1773,17 @@
       "model": "Carnival",
       "condition": "new",
       "price": 45080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Carnival SX",
+      "vin": "KNDNE5K37V6672184",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/08f53c40328f.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Carnival",
+      "condition": "new",
+      "price": 56730.0,
       "price_currency": "CAD"
     },
     {
@@ -2063,17 +1843,6 @@
     },
     {
       "name": "2027 Kia EV5 GT-Line AWD | Leatherette Seats | Panoramic Sunroof",
-      "vin": "KNDH5DDE4V7060024",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/ec47676b3c70.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5",
-      "condition": "new",
-      "price": 60530.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV5 GT-Line AWD | Leatherette Seats | Panoramic Sunroof",
       "vin": "KNDH5DDE6V7065886",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/fc6e576458f5.html",
       "year": 2027,
@@ -2084,25 +1853,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV9 Land w/GT-Line 6P Pkg AWD | HUD System | Parking Sensors",
-      "vin": "KNDAEFS51V6088790",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/b06d9a9a3d1c.html",
+      "name": "2027 Kia EV5 GT-Line Limited | Panoramic Sunroof | Leatherette Seats",
+      "vin": "KNDH54DA1V7072757",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/ad71b99aff6b.html",
       "year": 2027,
       "make": "Kia",
-      "model": "EV9 Land w/GT-Line 6P Pkg AWD",
+      "model": "EV5",
       "condition": "new",
-      "price": 82330.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV9 Land AWD | 7-Passenger | Leatherette Seats",
-      "vin": "KNDAFFS52V6088942",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/ec5bb4869630.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV9 Land AWD",
-      "condition": "new",
-      "price": 67530.0,
+      "price": 61530.0,
       "price_currency": "CAD"
     },
     {
@@ -2117,14 +1875,80 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia K4 LX | Remote Start | Heated Seats",
-      "vin": "3KPFT4DE4VE422849",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/956d283918a3.html",
+      "name": "2027 Kia EV9 Land w/Plus Nightsky Pkg AWD | 7-Passenger | Sunroof",
+      "vin": "KNDADFS52V6090115",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/c7b62bedbc5b.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 Land w/Plus Nightsky Pkg AWD",
+      "condition": "new",
+      "price": 73530.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV9 Land AWD | Navigation | Lane Follow Assist",
+      "vin": "KNDAFFS59V6090168",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/96df4e7d17f2.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 Land AWD",
+      "condition": "new",
+      "price": 67280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV9 Land w/GT-Line 6P Pkg AWD | HUD System | Parking Sensors",
+      "vin": "KNDAEFS52V6090158",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/da2851522d73.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 Land w/GT-Line 6P Pkg AWD",
+      "condition": "new",
+      "price": 82080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback GT-Line Turbo | Leatherette Seats | Sunroof",
+      "vin": "3KPFU5DC2VE440722",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/4724b054ee05.html",
       "year": 2027,
       "make": "Kia",
       "model": "K4",
       "condition": "new",
-      "price": 26780.0,
+      "price": 35080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback LX | Lane Keep Assist | Heated Seats",
+      "vin": "3KPFT5DE7VE446455",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/87f37d911a5e.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 27280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback EX | Remote Start | Lane Keep Assist",
+      "vin": "3KPFX5DE2VE443337",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/5e75c5ea506e.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 29830.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback EX Premium | Navigation | Sunroof",
+      "vin": "3KPFX5DE8VE460904",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/411ccfb06cf5.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 33230.0,
       "price_currency": "CAD"
     },
     {
@@ -2135,17 +1959,6 @@
       "make": "Kia",
       "model": "K4",
       "condition": "new"
-    },
-    {
-      "name": "2027 Kia K4 GT-Line Turbo | Leatherette Seats | Sunroof",
-      "vin": "3KPFU5DC2VE440722",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/73c65333dca2.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 35080.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2027 Kia K4 EX+ | Remote Start | Lane Keep Assist",
@@ -2159,28 +1972,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia K4 LX",
-      "vin": "3KPFT5DE7VE446455",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/29ad0a6fae0b.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 27280.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia K4 EX",
-      "vin": "3KPFX5DE2VE443337",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/69b443dff11b.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 29830.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia K4 EX",
       "vin": "3KPFU4DE9VE446562",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/003a6bcb19d3.html",
@@ -2189,6 +1980,17 @@
       "model": "K4",
       "condition": "new",
       "price": 29580.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 GT-Line Turbo",
+      "vin": "3KPFW4DC6VE468835",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/9c01cccfa61e.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 37330.0,
       "price_currency": "CAD"
     },
     {
@@ -2222,17 +2024,6 @@
       "model": "Seltos",
       "condition": "new",
       "price": 32980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos X-Line Limited AWD | Panoramic Sunroof | Remote Start",
-      "vin": "KNDEECD71V5018758",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/62412b4bdde6.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 43780.0,
       "price_currency": "CAD"
     },
     {
@@ -2280,17 +2071,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Seltos LX FWD | Remote Start | Lane Keep Assist",
-      "vin": "KNDEB3D34V7037380",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/9477c1632971.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 30980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Seltos EX Premium AWD | Remote Start | Panoramic Sunroof",
       "vin": "KNDECCD39V5024326",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/507f7f0f2db6.html",
@@ -2299,17 +2079,6 @@
       "model": "Seltos",
       "condition": "new",
       "price": 39280.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos LX | Remote Start | Lane Keep Assist",
-      "vin": "KNDEB3D37V5029267",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/b91c148288a9.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 30980.0,
       "price_currency": "CAD"
     },
     {
@@ -2357,7 +2126,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Seltos EX Premium AWD | Ventilated Seats | Panoramic Sunroof",
+      "name": "2027 Kia Seltos EX Premium AWD | Heated Seats | Remote Start",
       "vin": "KNDECCD37V7074758",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/b98f80b7ab6c.html",
       "year": 2027,
@@ -2390,15 +2159,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sorento Plug-In Hybrid SX AWD | Leather Seats | Surround View Monitor",
-      "vin": "KNDRMDJH6V5578170",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/e6288c854bd8.html",
+      "name": "2027 Kia Seltos LX FWD | Remote Start | Lane Keep Assist",
+      "vin": "KNDEB3D16V7089754",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/6c46b4ff656c.html",
       "year": 2027,
       "make": "Kia",
-      "model": "Sorento Plug-In Hybrid",
-      "condition": "new",
-      "price": 63480.0,
-      "price_currency": "CAD"
+      "model": "Seltos",
+      "condition": "new"
     },
     {
       "name": "2027 Kia Sportage Hybrid EX AWD | Leatherette Seats | Remote Start",
@@ -2654,6 +2421,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Kia Sportage Hybrid EX AWD | Leatherette Seats | Remote Start",
+      "vin": "KNDPVDDG4V7491587",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/b0be54397874.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 43430.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Kia Sportage Plug-in Hybrid EX Premium AWD | Remote Start | Leatherette Seats",
       "vin": "KNDPVDDH9V7462479",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/6367eefa1b57.html",
@@ -2720,14 +2498,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage LX",
-      "vin": "KNDPUCDF8V7558812",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/80b142daa505.html",
+      "name": "2027 Kia Sportage EX Premium AWD | Panoramic Sunroof | Power Liftgate",
+      "vin": "KNDPVCDF8V7566485",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/bbe6a4bd8e37.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage",
       "condition": "new",
-      "price": 37130.0,
+      "price": 44930.0,
       "price_currency": "CAD"
     }
   ]
