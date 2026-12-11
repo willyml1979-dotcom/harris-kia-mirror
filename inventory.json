@@ -1,7 +1,7 @@
 {
   "dealership": "Harris Kia",
-  "generated_at": "2026-12-09T22:37:48",
-  "vehicle_count": 229,
+  "generated_at": "2026-12-10T22:58:17",
+  "vehicle_count": 234,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -35,7 +35,7 @@
       "make": "Dodge",
       "model": "Grand Caravan",
       "condition": "used",
-      "price": 12230.0,
+      "price": 9999.0,
       "price_currency": "CAD"
     },
     {
@@ -46,7 +46,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "used",
-      "price": 18888.0,
+      "price": 19999.0,
       "price_currency": "CAD"
     },
     {
@@ -57,7 +57,7 @@
       "make": "Dodge",
       "model": "Dart",
       "condition": "used",
-      "price": 9888.0,
+      "price": 8888.0,
       "price_currency": "CAD"
     },
     {
@@ -68,7 +68,18 @@
       "make": "Kia",
       "model": "Sorento",
       "condition": "used",
-      "price": 13998.0,
+      "price": 12999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Toyota Camry Hybrid XLE | One Owner | Low Kilometers!",
+      "vin": "4T1BD1FK8FU172205",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/8393a5690f98.html",
+      "year": 2015,
+      "make": "Toyota",
+      "model": "Camry Hybrid",
+      "condition": "used",
+      "price": 19998.0,
       "price_currency": "CAD"
     },
     {
@@ -81,36 +92,34 @@
       "condition": "used"
     },
     {
-      "name": "2016 BMW 7 Series 750i xDrive AWD | Back-Up Camera | Leather Seats",
-      "vin": "WBA7B0C59GG526707",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/019c457aea51.html",
-      "year": 2016,
-      "make": "BMW",
-      "model": "7 Series",
+      "name": "2015 smart fortwo Passion | Heated Seats | No Accidents!",
+      "vin": "WMEEJ3BA0FK800015",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/e64e23d3eceb.html",
+      "year": 2015,
+      "make": "smart",
+      "model": "fortwo Passion",
       "condition": "used",
-      "price": 22878.0,
+      "price": 6999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Subaru Impreza Limited AWD | Heated Seats | Low Kilometers!",
-      "vin": "JF1GPAL63G8210819",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/50b0b190405c.html",
+      "name": "2016 Toyota RAV4 SE",
+      "vin": "2T3JFREV9GW486888",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/cd87342e6088.html",
       "year": 2016,
-      "make": "Subaru",
-      "model": "Impreza",
-      "condition": "used",
-      "price": 13775.0,
-      "price_currency": "CAD"
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used"
     },
     {
-      "name": "2017 GMC Sierra 1500 4WD | Navigation | Wi-Fi Hotspot",
-      "vin": "3GTU2LEC8HG486144",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/29ab12ddab9c.html",
+      "name": "2017 Honda Odyssey EX-L | Roof Rack | Leatherette Seats",
+      "vin": "5FNRL5H65HB500396",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/f86f92f5e96d.html",
       "year": 2017,
-      "make": "GMC",
-      "model": "Sierra 1500 4WD",
+      "make": "Honda",
+      "model": "Odyssey",
       "condition": "used",
-      "price": 24081.0,
+      "price": 22998.0,
       "price_currency": "CAD"
     },
     {
@@ -121,18 +130,7 @@
       "make": "Land",
       "model": "Rover Range Rover SC 4WD",
       "condition": "used",
-      "price": 39998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Honda Odyssey EX | Sunroof | Locally Owned!",
-      "vin": "5FNRL6H40JB508044",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/a267199ec681.html",
-      "year": 2018,
-      "make": "Honda",
-      "model": "Odyssey",
-      "condition": "used",
-      "price": 24900.0,
+      "price": 37888.0,
       "price_currency": "CAD"
     },
     {
@@ -154,7 +152,7 @@
       "make": "Jeep",
       "model": "Compass",
       "condition": "used",
-      "price": 15999.0,
+      "price": 14888.0,
       "price_currency": "CAD"
     },
     {
@@ -165,7 +163,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 16998.0,
+      "price": 15888.0,
       "price_currency": "CAD"
     },
     {
@@ -176,7 +174,7 @@
       "make": "Chevrolet",
       "model": "Equinox",
       "condition": "used",
-      "price": 19500.0,
+      "price": 17777.0,
       "price_currency": "CAD"
     },
     {
@@ -187,7 +185,18 @@
       "make": "Ford",
       "model": "EcoSport",
       "condition": "used",
-      "price": 13999.0,
+      "price": 12888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Ford F-150 Lariat 4WD | 360 Camera | Remote Start",
+      "vin": "1FTEW1E45KFB93252",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/5d9f83a8a17e.html",
+      "year": 2019,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 27498.0,
       "price_currency": "CAD"
     },
     {
@@ -198,7 +207,7 @@
       "make": "Jeep",
       "model": "Compass",
       "condition": "used",
-      "price": 14998.0,
+      "price": 11888.0,
       "price_currency": "CAD"
     },
     {
@@ -213,17 +222,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Mercedes-Benz A-Class Sedan A 220 AWD | Sunroof | Low Kilometers!",
-      "vin": "WDD3G4FB9KW009861",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/65fb236bb7fb.html",
-      "year": 2019,
-      "make": "Mercedes-Benz",
-      "model": "A-Class Sedan A 220 AWD",
-      "condition": "used",
-      "price": 24777.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Mitsubishi RVR ES | Heated Seats | Back-Up Camera",
       "vin": "JA4AH3AU5KU603130",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/3651bff0a2fe.html",
@@ -231,7 +229,7 @@
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "used",
-      "price": 14777.0,
+      "price": 13190.0,
       "price_currency": "CAD"
     },
     {
@@ -246,15 +244,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 GMC Sierra 1500 SLE",
-      "vin": "1GTR9BED7LZ312336",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/94e6468f971a.html",
-      "year": 2020,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used"
-    },
-    {
       "name": "2020 Kia Sportage EX AWD | All New Brakes! | New Tires!",
       "vin": "KNDPNCAC4L7794944",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/4adb1532f1d3.html",
@@ -262,7 +251,18 @@
       "make": "Kia",
       "model": "Sportage",
       "condition": "used",
-      "price": 19888.0,
+      "price": 18542.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Kia Sportage EX AWD | Sunroof | Apple CarPlay",
+      "vin": "KNDPNCAC7L7818900",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/3c137ba85fd2.html",
+      "year": 2020,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 17888.0,
       "price_currency": "CAD"
     },
     {
@@ -288,6 +288,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Volkswagen Atlas Cross Sport Execline",
+      "vin": "1V2NE2CA1LC230669",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/6a4a04f63ffb.html",
+      "year": 2020,
+      "make": "Volkswagen",
+      "model": "Atlas Cross Sport",
+      "condition": "used",
+      "price": 29999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 Ford Escape SE AWD | One Owner | No Accidents!",
       "vin": "1FMCU9G68MUA60179",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/a3de995d774f.html",
@@ -296,6 +307,17 @@
       "model": "Escape",
       "condition": "used",
       "price": 19998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Kona Electric Preferred | One Owner | No Accidents!",
+      "vin": "KM8K23AG0MU101386",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/bab4e101d394.html",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "used",
+      "price": 25665.0,
       "price_currency": "CAD"
     },
     {
@@ -310,17 +332,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Kia Sportage LX AWD | Heated Seats | Zero Accidents!",
-      "vin": "KNDPMCAC4M7916898",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/9e05edc84d22.html",
-      "year": 2021,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 19888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Mazda CX-30 GS AWD | Heated Seats | Low Kilometers!",
       "vin": "3MVDMBCL6MM260427",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/84e16b5e8b4e.html",
@@ -332,14 +343,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Nissan Rogue SV AWD | One Owner! | Locally Owned!",
-      "vin": "5N1AT3BB1MC728633",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/3c3404b11485.html",
+      "name": "2021 Toyota Tacoma Double Cab TRD Sport 4x4 | Leather-Trim | Back-Up Camera",
+      "vin": "5TFDZ5BN0MX058281",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/ae86e40c3822.html",
       "year": 2021,
-      "make": "Nissan",
-      "model": "Rogue",
+      "make": "Toyota",
+      "model": "Tacoma",
       "condition": "used",
-      "price": 21555.0,
+      "price": 44998.0,
       "price_currency": "CAD"
     },
     {
@@ -354,6 +365,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Ford Escape Plug-in Hybrid Titanium Plug-In Hybrid | One Owner | Accident Free!",
+      "vin": "1FMCU0LZ7NUA18423",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/e6f05a73637f.html",
+      "year": 2022,
+      "make": "Ford",
+      "model": "Escape Plug-In Hybrid",
+      "condition": "used",
+      "price": 29999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Ford F-150 XLT 4WD | FX4 Pkg | No Accidents!",
       "vin": "1FTEW1EP4NKD59900",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/2c4b77d46c72.html",
@@ -365,14 +387,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Infiniti QX80 Luxe 4WD | 7-Passenger | Leather Seats",
-      "vin": "JN8AZ2AE1N9290563",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/d149fac6b9d8.html",
+      "name": "2022 GMC Terrain SLT AWD | One Owner! | Low KMs!",
+      "vin": "3GKALVEV6NL266425",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/5cbc7f44b648.html",
       "year": 2022,
-      "make": "Infiniti",
-      "model": "QX80",
+      "make": "GMC",
+      "model": "Terrain",
       "condition": "used",
-      "price": 41888.0,
+      "price": 26977.0,
       "price_currency": "CAD"
     },
     {
@@ -409,14 +431,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Kia Soul EV Premium | Island Owned! | One Owner!",
-      "vin": "KNDJ23A23N7023805",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/e082aadb115a.html",
+      "name": "2022 Kia Soul EX+ | Back-Up Camera | Zero Accidents!",
+      "vin": "KNDJ33AU9N7186389",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/952ab787d465.html",
       "year": 2022,
       "make": "Kia",
-      "model": "Soul EV",
+      "model": "Soul",
       "condition": "used",
-      "price": 18888.0,
+      "price": 19888.0,
       "price_currency": "CAD"
     },
     {
@@ -431,25 +453,56 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Chevrolet Equinox LT AWD | Touchscreen | Heated Seats",
-      "vin": "3GNAXUEG4PS202170",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/ba9766262123.html",
-      "year": 2023,
-      "make": "Chevrolet",
-      "model": "Equinox",
+      "name": "2022 Mitsubishi Eclipse Cross SE",
+      "vin": "JA4ATVAA6NZ600969",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/2c906d3db43b.html",
+      "year": 2022,
+      "make": "Mitsubishi",
+      "model": "Eclipse Cross",
       "condition": "used",
-      "price": 25900.0,
+      "price": 22998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford Bronco Wildtrak 4x4 | One Owner | No Accidents!",
-      "vin": "1FMEE5DP2PLB69078",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/191b7de1815b.html",
+      "name": "2023 Ford Bronco Sport Big Bend",
+      "vin": "3FMCR9B69PRD91373",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/4df437b14616.html",
       "year": 2023,
       "make": "Ford",
-      "model": "Bronco",
+      "model": "Bronco Sport",
+      "condition": "used"
+    },
+    {
+      "name": "2023 Ford F-150 Tremor 4x4 | Reverse Sensors | No Accidents!",
+      "vin": "1FTEW1E84PFC95698",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/c625b61de8f1.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150",
       "condition": "used",
-      "price": 57888.0,
+      "price": 55888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Honda Civic Si Sedan | Sunroof | Low Kilometers!",
+      "vin": "2HGFE1E55PH080344",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/74eff70b9037.html",
+      "year": 2023,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 35888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Hyundai IONIQ 6 Preferred | Navigation | Heated Seats",
+      "vin": "KMHM34AA5PA036533",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/a05ab5009804.html",
+      "year": 2023,
+      "make": "Hyundai",
+      "model": "IONIQ 6",
+      "condition": "used",
+      "price": 33888.0,
       "price_currency": "CAD"
     },
     {
@@ -464,14 +517,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Hyundai Venue Preferred | Back-Up Camera | No Accidents!",
-      "vin": "KMHRC8A36PU252775",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/3c3c45663da7.html",
+      "name": "2023 Hyundai Venue Preferred | Bluetooth | No Accidents!",
+      "vin": "KMHRC8A39PU258604",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/76beb95813df.html",
       "year": 2023,
       "make": "Hyundai",
       "model": "Venue",
       "condition": "used",
-      "price": 19998.0,
+      "price": 19263.0,
       "price_currency": "CAD"
     },
     {
@@ -483,6 +536,50 @@
       "model": "Carnival",
       "condition": "used",
       "price": 39999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Forte Sedan EX | Heated Seats | Lane Keep Assist",
+      "vin": "3KPF34AD4PE649912",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/a4c8ee911762.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Forte",
+      "condition": "used",
+      "price": 19997.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Forte Sedan EX | Heated Seats | Apple CarPlay",
+      "vin": "3KPF34AD5PE624839",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/1ce077ca0f8f.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Forte",
+      "condition": "used",
+      "price": 19997.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Forte Sedan EX | Heated Seats | Clean CarFax!",
+      "vin": "3KPF34AD1PE678056",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/55fa9376675d.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Forte",
+      "condition": "used",
+      "price": 19997.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Niro EV Limited",
+      "vin": "KNDCT3L12P5065973",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/d7d45d559272.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Niro EV",
+      "condition": "used",
+      "price": 34998.0,
       "price_currency": "CAD"
     },
     {
@@ -519,6 +616,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Kia Sportage LX AWD | Heated Seats | Island Owned!",
+      "vin": "KNDPUCAF0P7050857",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/ddec80cef18a.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 26888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Mercedes-Benz GLC Coupe AMG 43 AWD | Lane Keep Assist | Clean CarFax!",
       "vin": "W1N0J6EB8PG142116",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/4d7e245c7625.html",
@@ -527,28 +635,6 @@
       "model": "GLC",
       "condition": "used",
       "price": 55998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Nissan Ariya PLATINUM+ AWD | Back-Up Camera | One Owner!",
-      "vin": "JN1DF0CD5PM704912",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/a0fbdadfe24c.html",
-      "year": 2023,
-      "make": "Nissan",
-      "model": "Ariya",
-      "condition": "used",
-      "price": 39998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Nissan Qashqai S AWD | New Tires! | No Accidents!",
-      "vin": "JN1BJ1AW1PW109026",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/ed7a10cb227f.html",
-      "year": 2023,
-      "make": "Nissan",
-      "model": "Qashqai",
-      "condition": "used",
-      "price": 23777.0,
       "price_currency": "CAD"
     },
     {
@@ -571,17 +657,6 @@
       "model": "Lyriq",
       "condition": "used",
       "price": 56999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chrysler Grand Caravan SXT | Leatherette Seats | No Accidents!",
-      "vin": "2C4RC1ZGXRR146719",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/adb77818fd0b.html",
-      "year": 2024,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "used",
-      "price": 32635.0,
       "price_currency": "CAD"
     },
     {
@@ -618,6 +693,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Infiniti QX80 LUXE 4WD | 7-Passenger | Clean CarFax!",
+      "vin": "JN8AZ2AE6R9327239",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/5cfb1fac2856.html",
+      "year": 2024,
+      "make": "Infiniti",
+      "model": "QX80",
+      "condition": "used",
+      "price": 43964.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Infiniti QX80 LUXE 4WD | 7-Passenger | Clean CarFax!",
+      "vin": "JN8AZ2AC0R9500753",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/cce36b16d5f1.html",
+      "year": 2024,
+      "make": "Infiniti",
+      "model": "QX80",
+      "condition": "used",
+      "price": 39999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Kia Carnival LX+ | 8-Passenger | Clean CarFax!",
       "vin": "KNDNB5H37R6399818",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/be6873f7a228.html",
@@ -640,23 +737,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Kia Forte Sedan LX",
+      "name": "2024 Kia Forte Sedan LX | Low Kilometers! | Accident Free!",
       "vin": "3KPF24AD6RE756014",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/f91f213bfee3.html",
       "year": 2024,
       "make": "Kia",
       "model": "Forte",
-      "condition": "used"
+      "condition": "used",
+      "price": 20998.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2024 Kia Sportage LX AWD | Back-Up Camera | No Accidents!",
-      "vin": "KNDPUCDF2R7281919",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/e6cb64834c81.html",
+      "name": "2024 Kia Seltos EX Premium AWD | Heated Seats | Low Kilometers!",
+      "vin": "KNDERCAA4R7538001",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/c2373f8c5f32.html",
       "year": 2024,
       "make": "Kia",
-      "model": "Sportage",
+      "model": "Seltos",
       "condition": "used",
-      "price": 26888.0,
+      "price": 27777.0,
       "price_currency": "CAD"
     },
     {
@@ -671,36 +770,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mitsubishi RVR ES AWC | Back-Up Camera | No Accidents!",
-      "vin": "JA4AJUAU8RU607287",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/0c04289482e0.html",
+      "name": "2024 Nissan Murano SL",
+      "vin": "5N1AZ2CS1RC124272",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/93c5cd60a7cf.html",
       "year": 2024,
-      "make": "Mitsubishi",
-      "model": "RVR",
+      "make": "Nissan",
+      "model": "Murano",
       "condition": "used",
-      "price": 23777.0,
+      "price": 34998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Tesla Model 3 Long Range AWD | One Owner! | Low Kilometers!",
-      "vin": "LRW3E7EBXRC240652",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/58b47e508273.html",
+      "name": "2024 Toyota Tundra SR 4x4 | Heated Seats | No Accidents!",
+      "vin": "5TFLA5DB4RX145436",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/35d6f7267978.html",
       "year": 2024,
-      "make": "Tesla",
-      "model": "Model 3",
+      "make": "Toyota",
+      "model": "Tundra",
       "condition": "used",
       "price": 52888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Volkswagen Tiguan Comfortline AWD | Heated Seats | Clean CarFax!",
-      "vin": "3VV2B7AX9RM129292",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/1dc989e98eec.html",
-      "year": 2024,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 33998.0,
       "price_currency": "CAD"
     },
     {
@@ -734,28 +822,6 @@
       "model": "Q3",
       "condition": "used",
       "price": 37555.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Audi Q5 Progressiv AWD | Leather Seats | Clean CarFax!",
-      "vin": "WA15AAGU0S2033812",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/b9e4de9f6e6e.html",
-      "year": 2025,
-      "make": "Audi",
-      "model": "Q5",
-      "condition": "used",
-      "price": 49790.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chrysler Grand Caravan SXT | Ultra Low Kilometers! | No Accidents!",
-      "vin": "2C4RC1ZG5SR605273",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/ee79f91395bb.html",
-      "year": 2025,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "used",
-      "price": 41998.0,
       "price_currency": "CAD"
     },
     {
@@ -803,17 +869,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Kona Preferred AWD | Lane Keep Assist | Back-Up Camera",
-      "vin": "KM8HCCAB0SU238143",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/154d761a4bb7.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "used",
-      "price": 28888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Hyundai Kona Preferred AWD | Lane Keep Assist |  Clean CarFax!",
       "vin": "KM8HCCAB4SU314401",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/3fd16d8db3ce.html",
@@ -822,17 +877,6 @@
       "model": "Kona",
       "condition": "used",
       "price": 27743.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Kona Preferred AWD | Lane Keep Assist | No Accidents!",
-      "vin": "KM8HCCABXSU290699",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/5d1af16798a0.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "used",
-      "price": 27650.0,
       "price_currency": "CAD"
     },
     {
@@ -858,6 +902,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Hyundai Tucson Hybrid Ultimate AWD | Low Kilometers! | No Accidents!",
+      "vin": "KM8JCDD10SU249041",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/6aa787d2c338.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Tucson Hybrid",
+      "condition": "used",
+      "price": 44998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Hyundai Tucson Preferred AWD | One Owner | No Accidents!",
       "vin": "5NMJBCDE0SH510244",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/954460ec8142.html",
@@ -866,6 +921,28 @@
       "model": "Tucson",
       "condition": "used",
       "price": 29888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Tucson Preferred AWD | Heated Seats | Clean CarFax!",
+      "vin": "5NMJBCDE9SH534252",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/a2377c12c812.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 30998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Tucson Preferred AWD | Heated Seats | Clean CarFax!",
+      "vin": "5NMJBCDE5SH547712",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/37bdc2b56f77.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 31798.0,
       "price_currency": "CAD"
     },
     {
@@ -880,17 +957,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Jeep Wrangler Sahara 4 Door 4x4 | New Tires! | Clean CarFax!",
-      "vin": "1C4PJXEG3SW633537",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/e2573471c220.html",
-      "year": 2025,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 49198.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Kia EV6 Land AWD | One Owner | Accident Free!",
       "vin": "5XYC3DJC0SG004342",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/b1b895f4fb4c.html",
@@ -899,17 +965,6 @@
       "model": "EV6 Land AWD",
       "condition": "used",
       "price": 52888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Kia EV9 Land AWD | One Owner | No Accidents!",
-      "vin": "KNDAFFS53S6052866",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/a21fc74e2e43.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "EV9 Land AWD",
-      "condition": "used",
-      "price": 67888.0,
       "price_currency": "CAD"
     },
     {
@@ -946,6 +1001,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Kia Sorento EX AWD | Leatherette Seats | Clean CarFax!",
+      "vin": "5XYRHDJF3SG378983",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/40c34de16ac8.html",
+      "year": 2025,
+      "make": "Kia",
+      "model": "Sorento",
+      "condition": "used",
+      "price": 39998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Kia Sportage X-Line Limited AWD w/Black Interior | Sunroof | Navigation",
       "vin": "KNDPXCDF7S7405311",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/e1c034d52aba.html",
@@ -957,14 +1023,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Sportage X-Line Limited AWD | Low Kilometers! | One Owner!",
-      "vin": "KNDPXCDF5S7362555",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/b76f098785ea.html",
+      "name": "2025 Kia Sportage LX AWD | One Owner! | Zero Accidents!",
+      "vin": "KNDPUCDF4S7367173",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/4c507abbddd7.html",
       "year": 2025,
       "make": "Kia",
       "model": "Sportage",
       "condition": "used",
-      "price": 36313.0,
+      "price": 30556.0,
       "price_currency": "CAD"
     },
     {
@@ -976,6 +1042,17 @@
       "model": "Sportage",
       "condition": "new",
       "price": 39499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mazda CX-90 MHEV GS-L AWD | Leatherette Seats | Clean CarFax!",
+      "vin": "JM3KKCHDXS1196206",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/fa3707305239.html",
+      "year": 2025,
+      "make": "Mazda",
+      "model": "CX-90 MHEV",
+      "condition": "used",
+      "price": 37888.0,
       "price_currency": "CAD"
     },
     {
@@ -1028,17 +1105,6 @@
       "condition": "used"
     },
     {
-      "name": "2025 Nissan Rogue S AWD | Back-Up Camera | Low Kilometers!",
-      "vin": "JN8BT3AB6SW168165",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/d695a1e96b4b.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 28998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Nissan Rogue SV Moonroof AWD | Parking Assist | Lane Keep Assist",
       "vin": "JN8BT3BB8SW166691",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/4cc62596f370.html",
@@ -1083,6 +1149,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Toyota Sienna XLE | Sunroof | One Owner",
+      "vin": "5TDGRKEC6SS266108",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/743db40e1e1d.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "used",
+      "price": 54879.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Volkswagen Atlas Cross Sport Execline AWD | Touchscreen | Heated Seats",
       "vin": "1V2FE2CA1SC211803",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/2a5aa3701f05.html",
@@ -1094,15 +1171,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Audi A3 Sedan AWD | Parking Sensors | Leather Seats | No Accidents!",
-      "vin": "WAUGUCGY3TA018679",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/a3fb0d39b347.html",
-      "year": 2026,
-      "make": "Audi",
-      "model": "A3 Sedan AWD",
-      "condition": "used",
-      "price": 35888.0,
-      "price_currency": "CAD"
+      "name": "2025 Volkswagen Taos Trendline",
+      "vin": "3VV8C7B23SM040947",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/5475a7008a82.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
     },
     {
       "name": "2026 Chevrolet Trax LT | Rear Park Assist | No Accidents!",
@@ -1113,6 +1188,17 @@
       "model": "Trax",
       "condition": "used",
       "price": 27999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford Bronco Sport Outer Banks 4x4 | Rear Parking Sensors | No Accidents!",
+      "vin": "3FMCR9CN6TRE16147",
+      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/9f081971d58c.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "used",
+      "price": 37888.0,
       "price_currency": "CAD"
     },
     {
@@ -1146,17 +1232,6 @@
       "model": "Niro EV",
       "condition": "used",
       "price": 42888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wave | Heated Seats | Sunroof",
-      "vin": "KNDCT3L11T5145775",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/f1b6e55b719f.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "used",
-      "price": 39999.0,
       "price_currency": "CAD"
     },
     {
@@ -1391,17 +1466,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV Wind+ | Parking Sensors | Navigation",
-      "vin": "KNDCR3L18T5156724",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/429223e86632.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 40945.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Niro EV Wind+ | Fully Electric | Navigation",
       "vin": "KNDCR3L16T5156995",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/535808af39c3.html",
@@ -1464,7 +1528,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41945.0,
+      "price": 40945.0,
       "price_currency": "CAD"
     },
     {
@@ -1475,7 +1539,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41945.0,
+      "price": 40945.0,
       "price_currency": "CAD"
     },
     {
@@ -1486,7 +1550,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41945.0,
+      "price": 40945.0,
       "price_currency": "CAD"
     },
     {
@@ -1497,7 +1561,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41945.0,
+      "price": 40945.0,
       "price_currency": "CAD"
     },
     {
@@ -1508,7 +1572,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 38980.0,
+      "price": 37980.0,
       "price_currency": "CAD"
     },
     {
@@ -1732,17 +1796,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Rogue SV AWD | New Tires! | Clean CarFax!",
-      "vin": "JN8BT3BB8TW373776",
-      "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/ba72608a6c58.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 30450.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 RAM 3500 Laramie 4x4 | Locally Owned! | No Accidents!",
       "vin": "3C63R3EL5TG254771",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/used/5264bc17acb4.html",
@@ -1958,7 +2011,9 @@
       "year": 2027,
       "make": "Kia",
       "model": "K4",
-      "condition": "new"
+      "condition": "new",
+      "price": 34580.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 Kia K4 EX+ | Remote Start | Lane Keep Assist",
@@ -2256,14 +2311,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid SX AWD | Panoramic Sunroof | Leatherette Seats",
+      "name": "2027 Kia Sportage Hybrid SX AWD | Power Liftgate | Panoramic Sunroof",
       "vin": "KNDPXDDG8V7469392",
       "url": "https://willyml1979-dotcom.github.io/harris-kia-mirror/new/7e1b3ec6a047.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "new",
-      "price": 50430.0,
+      "price": 49930.0,
       "price_currency": "CAD"
     },
     {
@@ -2274,7 +2329,7 @@
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "new",
-      "price": 50430.0,
+      "price": 49930.0,
       "price_currency": "CAD"
     },
     {
@@ -2285,7 +2340,7 @@
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "new",
-      "price": 44180.0,
+      "price": 43680.0,
       "price_currency": "CAD"
     },
     {
@@ -2307,7 +2362,7 @@
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "new",
-      "price": 44180.0,
+      "price": 43680.0,
       "price_currency": "CAD"
     },
     {
@@ -2318,7 +2373,7 @@
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "new",
-      "price": 46930.0,
+      "price": 46430.0,
       "price_currency": "CAD"
     },
     {
@@ -2329,7 +2384,7 @@
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "new",
-      "price": 47180.0,
+      "price": 46680.0,
       "price_currency": "CAD"
     },
     {
@@ -2340,7 +2395,7 @@
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "new",
-      "price": 47180.0,
+      "price": 46680.0,
       "price_currency": "CAD"
     },
     {
@@ -2351,7 +2406,7 @@
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "new",
-      "price": 47180.0,
+      "price": 46680.0,
       "price_currency": "CAD"
     },
     {
@@ -2461,7 +2516,7 @@
       "make": "Kia",
       "model": "Sportage",
       "condition": "new",
-      "price": 42680.0,
+      "price": 42930.0,
       "price_currency": "CAD"
     },
     {
